@@ -65,6 +65,8 @@ Feature	Description
 📍 AP Delivery	Select supported Andhra Pradesh locations
 ⚙️ Admin Dashboard	Manage books, users, discounts, and orders
 📦 Order Management	View orders and delivery-status information
+
+
 ✨ Features
 📖 1. Book Catalogue
 The catalogue helps customers discover and explore books.
@@ -152,6 +154,8 @@ Register	/register	Account creation
 Profile	/profile	Profile and password management
 My Orders	/orders	Customer order history
 Order Details	/orders/:id	Order information and status
+
+
 Verify the route names against frontend/src/App.jsx before publishing if they differ from the routes listed above.
 ⚙️ Admin Dashboard
 The admin dashboard provides management tools for bookstore operations.
@@ -162,6 +166,8 @@ Pricing Controls	Manage prices and discount percentages
 Category Discounts	Configure category-wide promotions
 Order Management	View orders and update delivery status
 User Management	View and manage user accounts
+
+
 The administrator interface centralizes book catalogue management, promotional pricing, customer administration, and order processing.
 
 Administrative operations should be protected by backend authorization.
@@ -179,6 +185,8 @@ JavaScript	Frontend interactions and application logic
 CSS3	Responsive styling and visual design
 Axios	HTTP requests to the backend
 React Context API	Shared application state
+
+
 ⚙️ Backend
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
@@ -194,6 +202,8 @@ JWT	Authentication tokens
 bcryptjs	Password hashing
 express-validator	Request validation
 Axios	Frontend API communication
+
+
 Confirm the dependencies against your actual package.json files before treating this list as exhaustive.
 🧠 Technical Skills Demonstrated
 1. Full-Stack Web Development
@@ -285,6 +295,8 @@ Controllers	Process requests and business logic
 Middleware	Authentication, authorization, and validation
 Mongoose Models	Define and access application data
 MongoDB	Store application information
+
+
 📂 Project Structure
 books-world-mern/
 │
@@ -424,29 +436,34 @@ The supplied project documentation describes a seeder intended to create:
 - A customer account.
 Check the seeder before running it against a database containing data you need to preserve.
 6. Start the Backend Server
-Open Terminal 1 in VS Code or PowerShell and run:
-cd "$HOME\\Desktop\\Worlds-Books-store\\books-world\\backend"
+Open Terminal 1 in VS Code (PowerShell) and navigate to the backend directory:
+cd "$HOME\Desktop\Worlds-Books-store\books-world\backend"
+Start the backend server:
 npm run dev
 Expected backend address:
 http://localhost:5000
-Keep this terminal open while using the application.
-7. Start the Frontend
-Open a second terminal (Terminal 2). Run:
-cd "$HOME\\Desktop\\Worlds-Books-store\\books-world\\frontend"
+Keep Terminal 1 running while using the application.
+7. Install Frontend Dependencies
+Open another terminal:
+cd frontend
+
 npm install
+8. Start the Frontend
+Open Terminal 2 in VS Code (a second terminal) and navigate to the frontend directory:
+cd "$HOME\Desktop\Worlds-Books-store\books-world\frontend"
+Start the frontend development server:
 npm run dev
 Expected frontend address:
 http://localhost:5173
-8. Open the Application
+Keep both backend and frontend terminals running while using the application.
+9. Open the Application
 Visit:
 
 http://localhost:5173
 
-Keep both terminals running:
-- Terminal 1: Backend server (http://localhost:5000)
-- Terminal 2: Frontend development server (http://localhost:5173)
-Note: These commands use the local Windows folder path for the current project. If you clone the repository into a different folder, replace "$HOME\\Desktop\\Worlds-Books-store\\books-world" with your actual project folder path. Run npm install inside both backend and frontend if you have not installed their dependencies yet.
-The commands above assume your backend package.json defines the dev script and your frontend package.json defines the Vite development script. Check those files if a command is unavailable.
+Keep both development servers running while using the application.
+
+The commands above assume your package.json files define the specified scripts. Check them if a command is unavailable.
 🔑 Demo Accounts
 The project documentation describes seeded administrator and customer accounts.
 
@@ -454,6 +471,8 @@ For security, use the credentials configured in your local seeder rather than pu
 Account	Purpose
 Administrator	Access the admin dashboard
 Customer	Explore the customer shopping experience
+
+
 Security reminder: Never use development demo passwords in production.
 🔌 API Overview
 The backend is organized into authentication, book, order, and user route modules.
@@ -462,6 +481,8 @@ Authentication	Registration, login, and token operations
 Books	Book catalogue and book management
 Users	User information, wishlist, and profile operations
 Orders	Order creation, history, and status management
+
+
 API Configuration
 The frontend uses a shared Axios instance:
 frontend/src/api/axios.js
@@ -494,6 +515,8 @@ Original Price	Price before discount
 Discount Percentage	Discount applied to the original price
 Final Price	Price after discount
 You Save	Difference between original and final prices
+
+
 Discount Formula
 For original price p and discount percentage d:
 Discount Amount = p × d / 100
@@ -509,6 +532,8 @@ Discount	20%
 Discount Amount	₹100
 Final Price	₹400
 Customer Savings	₹100
+
+
 This is an illustrative example. Actual results depend on the application's pricing and rounding rules.
 📍 Andhra Pradesh Delivery
 Books World provides a delivery-location dropdown for supported Andhra Pradesh locations.
@@ -532,6 +557,8 @@ Field	Validation Requirement
 Name	Begins with a letter and contains permitted characters
 Email	Gmail address
 Password	At least 8 characters, including uppercase, lowercase, number, and special character
+
+
 Security Features
 - JWT-based authentication.
 - Password hashing with bcryptjs.
@@ -570,6 +597,8 @@ Cart	Item movement and quantity updates
 Checkout	Delivery location and order creation
 Order Management	Order history and status changes
 Admin Dashboard	Book, user, and order management
+
+
 Only mark tests as successful after executing them.
 🚧 Future Enhancements
 Potential improvements for future versions:
